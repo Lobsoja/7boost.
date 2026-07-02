@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7BOOST. Privacy Policy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0a0a0a;
+            color: #e5e7eb;
+            margin: 0;
+            padding: 0;
+        }
+        .mono { font-family: 'IBM Plex Mono', monospace; }
+        .wrap {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem 6rem;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: #93c5fd;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-family: "IBM Plex Mono", monospace;
+            letter-spacing: 0.05em;
+        }
+        .back-link:hover { color: #3b82f6; }
+        .lang-note {
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 0.75rem;
+            color: #6b7280;
+            border: 1px solid #1f2937;
+            border-radius: 6px;
+            padding: 0.75rem 1rem;
+            margin-bottom: 2.5rem;
+            line-height: 1.6;
+        }
+        h1 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: #f3f4f6;
+            margin-top: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        h1:first-of-type { margin-top: 0; }
+        h2 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: #f3f4f6;
+            margin-top: 2.25rem;
+            margin-bottom: 0.75rem;
+            letter-spacing: 0.02em;
+        }
+        p, li {
+            font-size: 0.9rem;
+            line-height: 1.75;
+            color: #9ca3af;
+        }
+        ul { padding-left: 1.25rem; }
+        li { margin-bottom: 0.4rem; }
+        strong { color: #d1d5db; }
+        em { color: #93c5fd; font-style: italic; }
+        hr {
+            border: none;
+            border-top: 1px solid #1f2937;
+            margin: 1.5rem 0;
+        }
+        a { color: #3b82f6; }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <a href="index.html" class="back-link">&larr; BACK TO 7BOOST.</a>
+        <div class="lang-note">
+            This document is provided in French, as required for legal compliance with French and EU regulations (RGPD / LCEN). An <a href="privacy-en.html">English translation is available here</a> for convenience. For questions in English, contact <a href="mailto:contact@7boost.io">contact@7boost.io</a>.
+        </div>
+<h1>7BOOST. — Politique de confidentialité</h1>
+<p><em>Dernière mise à jour : 2 juillet 2026</em></p>
+<p>La présente politique de confidentialité a pour objet d'informer les utilisateurs de l'extension et du site 7BOOST. (ci-après le « Service ») de la manière dont leurs données personnelles sont collectées, utilisées, conservées et protégées, conformément au Règlement Général sur la Protection des Données (RGPD) et notamment à son article 13.</p>
+
+<h2>1. Identité et coordonnées du responsable de traitement</h2>
+<p>Le Service est édité à titre non professionnel par une personne physique, qui agit en qualité de responsable de traitement au sens du RGPD.</p>
+<p>Conformément aux dispositions de l'article 6-III de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique, l'éditeur du Service, personne physique agissant à titre non professionnel, exerce son droit à la préservation de son anonymat. Ses informations d'identification ont été communiquées à son hébergeur, qui est soumis au secret professionnel.</p>
+<p><strong>Contact :</strong> contact@7boost.io</p>
+<p><strong>Hébergement du site :</strong> GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis)</p>
+<p>Aucun délégué à la protection des données (DPO) n'a été désigné. Conformément à l'article 37 du RGPD, cette désignation n'est obligatoire que pour les autorités publiques, ou pour les organismes dont les activités de base impliquent un suivi régulier et systématique à grande échelle des personnes concernées, ou un traitement à grande échelle de données sensibles (article 9) ou relatives à des condamnations pénales. Le Service, édité par une personne physique à titre non professionnel et ne traitant pas de telles données à grande échelle, n'entre dans aucune de ces catégories. Toute question relative aux données personnelles peut être adressée à l'adresse de contact ci-dessus.</p>
+
+<h2>2. Données personnelles collectées</h2>
+<p>Dans le cadre de l'utilisation du Service, les catégories de données suivantes sont collectées :</p>
+<ul>
+<li>Données de compte : pseudonyme, adresse email et mot de passe (chiffré), via le système d'authentification Supabase Auth, lors de la création d'un compte.</li>
+<li>Données d'usage : nombre de requêtes de « boost » et d'extractions de mots-clés effectuées par jour, associées à l'identifiant du compte et à une date (table « usage »), afin d'appliquer les limites d'usage quotidiennes.</li>
+<li>Préférences locales : compteurs d'affichage journaliers, mots-clés par défaut, langue préférée et préférences d'interface, stockés localement sur l'appareil de l'utilisateur via chrome.storage.local et non transmis au Service.</li>
+<li>Données de connexion techniques : informations strictement nécessaires au fonctionnement de l'authentification (jeton de session Supabase).</li>
+<li>Empreinte cryptographique de l'adresse email : après suppression d'un compte, une empreinte non réversible de l'adresse email (HMAC-SHA256) est conservée à seule fin de prévention des abus de l'essai gratuit (voir section 6).</li>
+</ul>
+<p><em>Le Service ne collecte aucune donnée bancaire, aucune donnée de santé, aucune géolocalisation, et n'effectue aucun profilage des utilisateurs.</em></p>
+
+<h2>3. Finalités de la collecte</h2>
+<p>Les données personnelles décrites ci-dessus sont traitées pour les finalités suivantes :</p>
+<ul>
+<li>Permettre la création, l'authentification et la gestion du compte utilisateur (pseudonyme, email, mot de passe).</li>
+<li>Fournir la fonctionnalité principale du Service, à savoir la réécriture optimisée des prompts soumis par l'utilisateur.</li>
+<li>Appliquer les limites d'usage quotidiennes et prévenir les abus (données d'usage).</li>
+<li>Mémoriser les préférences de l'utilisateur afin d'améliorer son expérience (préférences locales).</li>
+<li>Prévenir la création abusive de comptes multiples visant à contourner la période d'essai gratuite (empreinte cryptographique de l'email, conservée après suppression du compte).</li>
+</ul>
+
+<h2>4. Base légale des traitements</h2>
+<ul>
+<li>Exécution du contrat : la création de compte, l'authentification, la fourniture du service de réécriture de prompts et l'application des quotas d'usage sont nécessaires à l'exécution du contrat conclu avec l'utilisateur lors de son inscription (article 6.1.b du RGPD).</li>
+<li>Intérêt légitime : la conservation des compteurs d'usage et la vérification des quotas répondent à l'intérêt légitime du responsable de traitement à assurer le bon fonctionnement et la sécurité du Service (article 6.1.f du RGPD).</li>
+<li>Intérêt légitime - prévention de la fraude : la conservation, après suppression d'un compte, d'une empreinte cryptographique non réversible de l'adresse email répond à l'intérêt légitime du responsable de traitement à prévenir la création abusive de comptes multiples visant à contourner la limitation de l'essai gratuit. Cette finalité est reconnue par le considérant 47 du RGPD comme pouvant constituer un intérêt légitime (article 6.1.f du RGPD). La conservation est strictement limitée à la durée nécessaire à cet objectif (voir section 6).</li>
+</ul>
+
+<h2>5. Destinataires et partage des données</h2>
+<p>Les données personnelles ne sont ni vendues, ni louées, ni échangées avec des tiers à des fins commerciales. Elles peuvent être transmises aux destinataires suivants, dans la stricte mesure nécessaire au fonctionnement du Service :</p>
+<ul>
+<li>Supabase Inc. : hébergement de la base de données et gestion de l'authentification, stockage des données d'usage et de l'empreinte cryptographique de l'email. L'instance Supabase utilisée pour le Service est hébergée dans l'Union européenne. Supabase agit en qualité de sous-traitant au sens du RGPD.</li>
+<li>Mistral AI (prestataire d'intelligence artificielle) : réception du contenu du prompt de l'utilisateur (et, le cas échéant, des mots-clés de style et de la langue de sortie souhaitée) à des fins de génération du prompt optimisé. Ce contenu est transmis à chaque requête via une fonction Edge sécurisée et non conservé par le Service au-delà du traitement de la requête.</li>
+<li>GitHub Pages (GitHub, Inc.) : hébergement du site internet vitrine du Service. GitHub, Inc. est une société établie aux États-Unis. À ce titre, la consultation du site vitrine peut entraîner l'enregistrement de données techniques telles que l'adresse IP du visiteur par les infrastructures de GitHub. GitHub, Inc. est certifiée au titre du Data Privacy Framework UE-États-Unis, ce qui constitue le fondement du transfert de ces données vers les États-Unis (article 45 du RGPD). Ce cadre fait l'objet d'une surveillance réglementaire en cours au niveau européen.</li>
+</ul>
+<p>Aucune donnée personnelle liée au compte de l'utilisateur (pseudonyme, email, identifiant de compte) n'est transmise à Mistral AI. Seul le contenu textuel du prompt soumis par l'utilisateur (et les éventuels mots-clés de style associés) est envoyé, dans la seule finalité technique d'optimisation du prompt.</p>
+<p>Mistral AI est une société de droit français dont le siège est situé dans l'Union européenne (Paris, France). Le traitement du contenu des prompts par Mistral AI s'effectue donc au sein de l'Union européenne, sans transfert vers un pays tiers, et dans le respect des obligations du RGPD applicables aux sous-traitants établis dans l'Union européenne.</p>
+<p><em>Si l'utilisateur choisit d'inclure dans le texte de son prompt des données à caractère personnel (les siennes ou celles de tiers), il en est seul responsable. Le Service ne contrôle ni ne filtre le contenu des prompts soumis.</em></p>
+
+<h2>6. Durée de conservation des données</h2>
+<ul>
+<li>Données de compte (pseudonyme, email, mot de passe) : conservées pendant toute la durée de vie du compte. À la suppression du compte, l'email en clair est supprimé immédiatement par le système d'authentification et les autres données identifiantes sont effacées quasi-immédiatement. Ces données peuvent subsister dans les sauvegardes techniques de l'hébergeur jusqu'à 30 jours supplémentaires, hors du contrôle direct du responsable de traitement. Exception - empreinte cryptographique de l'adresse email : une empreinte HMAC-SHA256 (avec clé secrète conservée exclusivement côté serveur) est conservée après suppression du compte, à seule fin de détecter une tentative de recréation abusive d'un compte pour bénéficier d'un nouvel essai gratuit. Cette empreinte ne permet pas, à elle seule, de retrouver l'adresse email d'origine. Elle est supprimée automatiquement par un processus technique planifié 18 mois après la date de suppression du compte. La date de suppression du compte (deleted_at) est conservée le temps nécessaire au calcul de ce délai, soit au plus 18 mois.</li>
+<li>Données d'usage (compteurs journaliers) : supprimées immédiatement à la suppression du compte. Pour les comptes actifs, ces données sont conservées le temps nécessaire à l'application des limites quotidiennes et à la détection d'éventuels usages anormaux.</li>
+<li>Contenu des prompts : non conservé par le Service après traitement de la requête. Le prestataire d'intelligence artificielle peut appliquer sa propre politique de conservation, décrite dans ses conditions d'utilisation.</li>
+<li>Préférences locales (chrome.storage.local) : stockées sur l'appareil de l'utilisateur. Elles ne sont pas supprimées automatiquement à la suppression du compte et restent sur l'appareil jusqu'à leur suppression manuelle ou la désinstallation de l'extension.</li>
+</ul>
+
+<h2>7. Sécurité des données</h2>
+<p>Le responsable de traitement met en œuvre des mesures techniques et organisationnelles appropriées afin de protéger les données personnelles contre tout accès non autorisé, perte, altération ou divulgation, notamment :</p>
+<ul>
+<li>La clé d'accès à l'API du prestataire d'intelligence artificielle est stockée exclusivement dans les secrets de la fonction Edge côté serveur et n'est jamais exposée dans le code de l'extension ni accessible côté client.</li>
+<li>Toute requête vers les fonctions de traitement est soumise à une vérification d'authentification (jeton JWT) ; toute requête non authentifiée est rejetée.</li>
+<li>Les mots de passe sont gérés de manière chiffrée par le prestataire d'authentification (Supabase Auth) et ne sont jamais stockés en clair.</li>
+<li>Les tables de données sont protégées par des règles de sécurité au niveau des lignes (Row Level Security) ; les écritures en base ne sont possibles que via les fonctions Edge du Service.</li>
+<li>L'empreinte cryptographique de l'email est calculée via HMAC-SHA256. Il s'agit d'une donnée pseudonymisée : elle ne permet pas d'identifier un utilisateur sans disposer à la fois de la clé secrète (conservée côté serveur uniquement) et de l'adresse email à tester. Elle n'est jamais exposée côté client.</li>
+</ul>
+
+<h2>8. Droits des utilisateurs</h2>
+<p>Conformément au RGPD, tout utilisateur dispose des droits suivants sur ses données personnelles :</p>
+<ul>
+<li>Droit d'accès : obtenir la confirmation que des données le concernant sont traitées et en obtenir une copie (article 15 du RGPD). S'agissant de l'empreinte cryptographique conservée après suppression du compte, le responsable de traitement peut confirmer l'existence ou l'absence d'un tel enregistrement, sans en exposer la valeur brute.</li>
+<li>Droit de rectification : demander la correction de données inexactes ou incomplètes (article 16 du RGPD).</li>
+<li>Droit à l'effacement : demander la suppression de ses données personnelles, notamment par la suppression de son compte (article 17 du RGPD). La conservation résiduelle de l'empreinte cryptographique après suppression du compte est justifiée par l'intérêt légitime de prévention de la fraude et prend fin automatiquement après 18 mois.</li>
+<li>Droit d'opposition : s'opposer, pour des motifs légitimes, au traitement de ses données fondé sur l'intérêt légitime du responsable de traitement (article 21 du RGPD). Toute demande d'opposition sera examinée individuellement. S'agissant de l'empreinte cryptographique conservée après suppression du compte, le responsable de traitement se réserve la possibilité de maintenir ce traitement lorsque la demande d'opposition est présentée dans un contexte laissant supposer une tentative de contournement de l'essai gratuit, la conservation répondant alors à des motifs légitimes impérieux au sens de l'article 21(1) du RGPD.</li>
+<li>Droit à la portabilité : recevoir les données fournies dans un format structuré, couramment utilisé et lisible par machine (article 20 du RGPD).</li>
+<li>Droit à la limitation du traitement : demander la limitation du traitement de ses données dans certains cas prévus par le RGPD.</li>
+</ul>
+<p>Ces droits peuvent être exercés en écrivant à l'adresse <strong>contact@7boost.io</strong>. Une réponse sera apportée dans un délai d'un mois à compter de la réception de la demande, ce délai pouvant être prolongé de deux mois supplémentaires en cas de demande complexe ou de volume élevé de demandes, conformément à l'article 12.3 du RGPD.</p>
+
+<h2>9. Droit d'introduire une réclamation</h2>
+<p>Si l'utilisateur estime, après avoir contacté le responsable de traitement, que ses droits ne sont pas respectés, il peut introduire une réclamation auprès de la Commission Nationale de l'Informatique et des Libertés (CNIL) :</p>
+<ul>
+<li>Par voie électronique : www.cnil.fr</li>
+<li>Par courrier : CNIL, 3 Place de Fontenoy, TSA 80715, 75334 Paris Cedex 07</li>
+</ul>
+
+<h2>10. Cookies et traceurs</h2>
+<p>Le site internet de 7BOOST. n'utilise, à ce jour, aucun cookie analytique, publicitaire ou de personnalisation nécessitant un consentement préalable. Seuls des cookies strictement nécessaires au fonctionnement (notamment liés à l'authentification au sein de l'extension) peuvent être utilisés et ne nécessitent pas de consentement au sens de la directive ePrivacy et des lignes directrices de la CNIL.</p>
+<p><em>En cas d'évolution future intégrant des cookies soumis à consentement (par exemple des outils de mesure d'audience), la présente politique sera mise à jour et un dispositif de recueil du consentement sera mis en place préalablement au dépôt de ces cookies.</em></p>
+
+<h2>11. Modification de la politique de confidentialité</h2>
+<p>Le responsable de traitement se réserve le droit de modifier la présente politique de confidentialité à tout moment, notamment pour se conformer à toute évolution réglementaire, technique ou jurisprudentielle. La version applicable est celle publiée sur le site et l'extension à la date de consultation, avec mention de la date de dernière mise à jour en en-tête du présent document.</p>
+
+    </div>
+</body>
+</html>
